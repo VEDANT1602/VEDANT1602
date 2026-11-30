@@ -8,6 +8,8 @@ For fulfillment, you can follow a single shopper’s assignments through the [gr
 
 ## Research working papers
 
+[Browse my research library](https://github.com/VEDANT1602/research-library) for 15 papers, downloadable PDFs, BibTeX citations and the code and results behind each study.
+
 The date range beside each title is its research period (author-reported). Public working-paper editions updated November 24, 2026.
 
 ### Workshop and preprint candidates
