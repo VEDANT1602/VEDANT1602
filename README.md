@@ -7,6 +7,10 @@ I’m a machine learning engineer. At CSAA Insurance Group I work on fraud scori
 - [Delayed cue recall](https://github.com/VEDANT1602/delayed-cue-recall) — The network had to remember its first cue while reading distracting symbols. Across 16 paired runs, training it to predict those symbols too increased the average time to sustained 90% recall from 70 to 78.75 updates.
 - [GPU inference](https://github.com/VEDANT1602/inference-systems-lab/tree/main/results/colab-t4) — The raw times are here for seven runs of one attention layer on a Tesla T4. The repository also shows exactly where the vLLM and Nebius measurements are still open.
 
-The [six-project portfolio](https://github.com/VEDANT1602/DataScienceProject) also covers MovieLens recommendations, card fraud and training recovery. My [attention preprint](https://doi.org/10.5281/zenodo.24375579) examines how much a benchmark’s choice of reference changes the apparent benefit of KV caching.
+The [six-project portfolio](https://github.com/VEDANT1602/DataScienceProject) also covers MovieLens recommendations, card fraud and training recovery.
+
+I compared Amazon Q's May and July 2024 submissions to SWE-bench Verified. July solved 66 more issues overall and missed 23 that May had solved. [Check the issue counts and three other results in Python](https://github.com/VEDANT1602/research-library/blob/main/REPRODUCE.md) or browse my [research library](https://github.com/VEDANT1602/research-library).
+
+My [attention preprint](https://doi.org/10.5281/zenodo.24375579) examines how much a benchmark’s choice of reference changes the apparent benefit of KV caching.
 
 [LinkedIn](https://www.linkedin.com/in/vedant-thaker/)
