@@ -7,7 +7,7 @@ I’m a machine learning engineer. At CSAA Insurance Group I work on fraud scori
 - [Delayed cue recall](https://github.com/VEDANT1602/delayed-cue-recall) — The network had to remember its first cue while reading distracting symbols. Across 16 paired runs, training it to predict those symbols too increased the average time to sustained 90% recall from 70 to 78.75 updates.
 - [GPU inference](https://github.com/VEDANT1602/inference-systems-lab/tree/main/results/colab-t4) — The raw times are here for seven runs of one attention layer on a Tesla T4. The repository also shows exactly where the vLLM and Nebius measurements are still open.
 
-The [six-project portfolio](https://github.com/VEDANT1602/DataScienceProject) also covers MovieLens recommendations, card fraud and training recovery.
+In my [card fraud study](https://github.com/VEDANT1602/hybrid-fraud-gnn), I allowed five reviews an hour. That gave each model 120 chances to flag fraud on the second day. XGBoost caught 80 cases and logistic regression caught 67. The [six-project portfolio](https://github.com/VEDANT1602/DataScienceProject) also covers MovieLens recommendations and training recovery.
 
 I compared Amazon Q's May and July 2024 submissions to SWE-bench Verified. July solved 66 more issues overall and missed 23 that May had solved. [Check the issue counts and three other results in Python](https://github.com/VEDANT1602/research-library/blob/main/REPRODUCE.md) or browse my [research library](https://github.com/VEDANT1602/research-library).
 
