@@ -1,16 +1,25 @@
 # Vedant Thaker
 
-I’m a machine learning engineer. At CSAA Insurance Group I work on fraud scoring and the tools reviewers use. At Ace Infoway I worked on grocery fulfillment and recommendations.
+I'm a senior machine learning engineer at CSAA Insurance Group. I build fraud models and the software reviewers use to investigate a case. At Ace Infoway, I worked with customers on recommendations, demand forecasts and grocery fulfillment.
 
-- [Delivery estimates](https://github.com/VEDANT1602/dispatch-eta-lab) — On 51,698 NYC taxi trips, a pickup-zone and time median came within two seconds of XGBoost’s average error. I kept both in the report so you can judge what the extra fit bought.
-- [Retail policy evaluation](https://github.com/VEDANT1602/fulfillment-policy-lab) — How well can you estimate clicks for a different recommendation policy from yesterday’s logs? ZOZO’s separate randomized arm gives that estimate something to answer to.
-- [Delayed cue recall](https://github.com/VEDANT1602/delayed-cue-recall) — The network had to remember its first cue while reading distracting symbols. Across 16 paired runs, training it to predict those symbols too increased the average time to sustained 90% recall from 70 to 78.75 updates.
-- [GPU inference](https://github.com/VEDANT1602/inference-systems-lab/tree/main/results/colab-t4) — The raw times are here for seven runs of one attention layer on a Tesla T4. The repository also shows exactly where the vLLM and Nebius measurements are still open.
+## Try a failed booking
 
-In my [card fraud study](https://github.com/VEDANT1602/hybrid-fraud-gnn), I allowed five reviews an hour. That gave each model 120 chances to flag fraud on the second day. XGBoost caught 80 cases and logistic regression caught 67. The [six-project portfolio](https://github.com/VEDANT1602/DataScienceProject) also covers MovieLens recommendations and training recovery.
+[Open Care Call Replay](https://vedant1602.github.io/care-call-replay/#booking) and choose **Book but lose receipt**. Now switch the interview to Thursday and check the calendar. Tuesday is still booked. What should the agent tell the caller?
 
-I compared Amazon Q's May and July 2024 submissions to SWE-bench Verified. July solved 66 more issues overall and missed 23 that May had solved. [Check the issue counts and three other results in Python](https://github.com/VEDANT1602/research-library/blob/main/REPRODUCE.md) or browse my [research library](https://github.com/VEDANT1602/research-library).
+I built the [simulator and tests](https://github.com/VEDANT1602/care-call-replay) to check what happens when a write succeeds but the confirmation never arrives. You can try it in your browser with fictional calls.
 
-My [attention preprint](https://doi.org/10.5281/zenodo.24375579) examines how much a benchmark’s choice of reference changes the apparent benefit of KV caching.
+## Three experiments I keep coming back to
 
-[LinkedIn](https://www.linkedin.com/in/vedant-thaker/)
+- **[Fraud review](https://github.com/VEDANT1602/hybrid-fraud-gnn)**. With five reviews an hour, which cases would I put first? On day two of a public card dataset, XGBoost caught 80 frauds and logistic regression caught 67. Each had the same 120 review slots.
+- **[Retail recommendations](https://github.com/VEDANT1602/fulfillment-policy-lab)**. I estimated 5.175 clicks per 1,000 impressions from ZOZOTOWN's recommendation logs. A separate randomized arm running at the same time recorded 5.111 after matching the daily traffic mix.
+- **[Delivery estimates](https://github.com/VEDANT1602/dispatch-eta-lab)**. On 51,698 NYC taxi trips, XGBoost improved mean absolute error by 1.33 seconds over a pickup-zone and time median. The simpler model's upper bound covered 66 more trips.
+
+These are my public experiments. The [portfolio](https://github.com/VEDANT1602/DataScienceProject) also covers MovieLens ranking and recovery from a damaged training checkpoint.
+
+## Inference and evaluation
+
+In my [attention preprint](https://doi.org/10.5281/zenodo.24375579), I changed the reference implementation and measured how much of the apparent KV-cache speedup survived. The [seven NVIDIA T4 trials](https://github.com/VEDANT1602/inference-systems-lab/tree/main/results/colab-t4) time one attention layer.
+
+I also tested [what an extra prediction task does to recall](https://github.com/VEDANT1602/delayed-cue-recall) and [which previously solved issues a coding agent lost](https://github.com/VEDANT1602/research-library/blob/main/REPRODUCE.md).
+
+[Research library](https://github.com/VEDANT1602/research-library) · [LinkedIn](https://www.linkedin.com/in/vedant-thaker/)
