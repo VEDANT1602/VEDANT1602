@@ -1,25 +1,21 @@
 # Vedant Thaker
 
-I'm a senior machine learning engineer at CSAA Insurance Group. I build fraud models and the software reviewers use to investigate a case. At Ace Infoway, I worked with customers on recommendations, demand forecasts and grocery fulfillment.
+I’m a senior machine learning engineer at CSAA Insurance Group. I build fraud models and the workspace investigators use to check the evidence behind each recommendation. At Ace Infoway, I worked on grocery fulfillment, recommendations and demand forecasting.
 
-## Try a failed booking
+## What would you do with five review slots an hour?
 
-[Open Care Call Replay](https://vedant1602.github.io/care-call-replay/#booking) and choose **Book but lose receipt**. Now switch the interview to Thursday and check the calendar. Tuesday is still booked. What should the agent tell the caller?
+I gave two models the same 120 slots on one day of public card data. XGBoost found 80 frauds and logistic regression found 67. Even the stronger model left 131 frauds outside the queue. [See the fraud review study](https://vedant1602.github.io/hybrid-fraud-gnn/).
 
-I built the [simulator and tests](https://github.com/VEDANT1602/care-call-replay) to check what happens when a write succeeds but the confirmation never arrives. You can try it in your browser with fictional calls.
+## Selected projects
 
-## Three experiments I keep coming back to
+| Question | What I found |
+| --- | --- |
+| [How accurate is a pizza ETA?](https://vedant1602.github.io/windowcast-eta/) | Showing a wider window raised coverage from 48.7% to 65.6% on the same 34,791 historical orders. |
+| [Should an app remember a grocery substitute?](https://vedant1602.github.io/grocery-substitution-experiment/) | In a simulation with 300,000 customers, stale choices saved shoppers time while raising complaints by 1.751 percentage points. |
+| [Did the appointment go through?](https://vedant1602.github.io/care-call-replay/) | In 1,720 simulated sessions the booking agent finished without a receipt. I kept those appointments unconfirmed. |
+| [When does the clock start for inference?](https://vedant1602.github.io/inference-systems-lab/) | One test request waited 20.3 ms for a worker and took another 16.6 ms after that. Timing only the second part misses over half the wait. |
+| [Will a dispatch experiment work next month?](https://vedant1602.github.io/ride-switchback/) | The same design detected a simulated 2% gain in 84.75% of February trials and 58.10% of May trials. |
 
-- **[Fraud review](https://github.com/VEDANT1602/hybrid-fraud-gnn)**. With five reviews an hour, which cases would I put first? On day two of a public card dataset, XGBoost caught 80 frauds and logistic regression caught 67. Each had the same 120 review slots.
-- **[Retail recommendations](https://github.com/VEDANT1602/fulfillment-policy-lab)**. I estimated 5.175 clicks per 1,000 impressions from ZOZOTOWN's recommendation logs. A separate randomized arm running at the same time recorded 5.111 after matching the daily traffic mix.
-- **[Delivery estimates](https://github.com/VEDANT1602/dispatch-eta-lab)**. On 51,698 NYC taxi trips, XGBoost improved mean absolute error by 1.33 seconds over a pickup-zone and time median. The simpler model's upper bound covered 66 more trips.
+I keep the implementation private. I’m happy to walk through a project and explain the decisions behind it.
 
-These are my public experiments. The [portfolio](https://github.com/VEDANT1602/DataScienceProject) also covers MovieLens ranking and recovery from a damaged training checkpoint.
-
-## Inference and evaluation
-
-In my [attention preprint](https://doi.org/10.5281/zenodo.24375579), I changed the reference implementation and measured how much of the apparent KV-cache speedup survived. The [seven NVIDIA T4 trials](https://github.com/VEDANT1602/inference-systems-lab/tree/main/results/colab-t4) time one attention layer.
-
-I also tested [what an extra prediction task does to recall](https://github.com/VEDANT1602/delayed-cue-recall) and [which previously solved issues a coding agent lost](https://github.com/VEDANT1602/research-library/blob/main/REPRODUCE.md).
-
-[Research library](https://github.com/VEDANT1602/research-library) · [LinkedIn](https://www.linkedin.com/in/vedant-thaker/)
+[All project summaries](https://vedant1602.github.io/) · [Research](https://vedant1602.github.io/research-library/) · [Attention preprint](https://doi.org/10.5281/zenodo.24375579) · [LinkedIn](https://www.linkedin.com/in/vedant-thaker/)

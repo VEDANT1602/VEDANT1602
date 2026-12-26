@@ -7,13 +7,11 @@ README = Path(__file__).with_name("README.md")
 # These are the exact URLs this page cites. A typo in a results directory
 # still points to the right owner and repository but breaks the evidence link.
 PROJECTS = {
-    "care-call-replay", "dispatch-eta-lab", "fulfillment-policy-lab", "delayed-cue-recall",
-    "hybrid-fraud-gnn", "DataScienceProject", "research-library",
-    "inference-systems-lab/tree/main/results/colab-t4",
-    "research-library/blob/main/REPRODUCE.md",
+    "hybrid-fraud-gnn/", "windowcast-eta/", "grocery-substitution-experiment/",
+    "care-call-replay/", "inference-systems-lab/", "ride-switchback/", "research-library/",
 }
 OTHER_LINKS = {
-    "https://vedant1602.github.io/care-call-replay/#booking",
+    "https://vedant1602.github.io/",
     "https://www.linkedin.com/in/vedant-thaker/",
     "https://doi.org/10.5281/zenodo.24375579",
 }
@@ -24,7 +22,7 @@ def projects(text):
     for address in re.findall(r"\]\(([^)]+)\)", text):
         if address in OTHER_LINKS:
             continue
-        prefix = "https://github.com/VEDANT1602/"
+        prefix = "https://vedant1602.github.io/"
         path = address.removeprefix(prefix)
         if not address.startswith(prefix) or path not in PROJECTS:
             raise ValueError(f"Review destination {address}")
@@ -40,9 +38,9 @@ class ProfileTests(unittest.TestCase):
             self.assertIn(f"]({link})", text)
 
     def test_booking_demo(self):
-        live = "https://vedant1602.github.io/care-call-replay/#booking"
+        live = "https://vedant1602.github.io/care-call-replay/"
         self.assertIn(f"]({live})", README.read_text(encoding="utf8"))
-        self.assertEqual(projects(f"[Try the booking demo]({live})"), set())
+        self.assertEqual(projects(f"[Booking case study]({live})"), {"care-call-replay/"})
 
     def test_other_pages_or_fragments_are_rejected(self):
         for ending in ("unrelated/#booking", "care-call-replay/#missing",
@@ -65,7 +63,7 @@ class ProfileTests(unittest.TestCase):
         for path in ("inference-systems-lab/tree/main/results/nonexistent",
                      "research-library/blob/main/typo.md", "dispatch-eta-lab?unexpected=1"):
             with self.subTest(path=path), self.assertRaises(ValueError):
-                projects(f"[Link](https://github.com/VEDANT1602/{path})")
+                projects(f"[Link](https://vedant1602.github.io/{path})")
 
 
 if __name__ == "__main__":
