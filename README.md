@@ -10,7 +10,7 @@ I gave two models the same 120 slots on one day of public card data. XGBoost fou
 
 | Question | What I found |
 | --- | --- |
-| [How accurate is a pizza ETA?](https://vedant1602.github.io/windowcast-eta/) | Showing a wider window raised coverage from 48.7% to 65.6% on the same 34,791 historical orders. |
+| [Which deliveries need a wider window?](https://vedant1602.github.io/windowcast-eta/) | Moving four minutes to high-uncertainty orders raised their coverage from 55.1% to 62.7%. The most predictable orders lost coverage. |
 | [Should an app remember a grocery substitute?](https://vedant1602.github.io/grocery-substitution-experiment/) | In a simulation with 300,000 customers, stale choices saved shoppers time while raising complaints by 1.751 percentage points. |
 | [Did the appointment go through?](https://vedant1602.github.io/care-call-replay/) | In 1,720 simulated sessions the booking agent finished without a receipt. I kept those appointments unconfirmed. |
 | [When does the clock start for inference?](https://vedant1602.github.io/inference-systems-lab/) | One test request waited 20.3 ms for a worker and took another 16.6 ms after that. Timing only the second part misses over half the wait. |
